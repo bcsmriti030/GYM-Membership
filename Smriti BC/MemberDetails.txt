@@ -1,0 +1,3 @@
+ID    Name            Location        Phone           Email                     Membership Start Date Plan       Price      Attendance Loyalty Points  Active Status Full Payment    Discount Amount Net Amount Paid
+1     smriti          panipokhari     9876543219      smriti                    2025-1-1             basic      6500.00    1          5.00            true       -               -               -              
+3     ert             cvbn            2345678         sadfgh                    2025-1-1             Premium    50000.0    0          0.00            false      false           0.00            9876.00        
